@@ -1,0 +1,9 @@
+{
+  "timezone": "Asia/Bangkok",
+  "units": "metric",
+  "show_event_titles": true,
+  "locations": [
+    {"place": "Shanghai", "latitude": 31.2304, "longitude": 121.4737, "timezone": "Asia/Shanghai"},
+    {"place": "Hua Hin",  "latitude": 12.5684, "longitude": 99.9577,  "timezone": "Asia/Bangkok"}
+  ]
+}

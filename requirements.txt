@@ -1,0 +1,4 @@
+Pillow
+requests
+icalendar
+recurring-ical-events
